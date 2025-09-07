@@ -1,0 +1,340 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.main-container {
+  background-color: #9ba9eb;
+  min-height: 100vh;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 20px;
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.password-manager-logo-img {
+  height: 45px;
+  width: 150px;
+  margin-bottom: 30px;
+}
+
+.sub-div1 {
+  background-color: #5763a5;
+  height: 50vh;
+  width: 100%;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 40px;
+  border-radius: 5px;
+}
+
+.add-details {
+  background-color: #454f84;
+  color: #f8fafc;
+  height: auto;
+  width: 350px;
+  display: flex;
+  padding: 20px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  border-radius: 4px;
+}
+
+.detail-heading {
+  font-size: 16px;
+  font-family: 'Roboto';
+  font-weight: normal;
+}
+
+.input-holder {
+  background-color: #f8fafc;
+  height: 35px;
+  width: 100%;
+  border-radius: 2px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.input-image {
+  height: 14px;
+  width: 100%;
+  margin: 10px;
+}
+
+.input-element {
+  background-color: transparent;
+  border-left-color: #94a3b8;
+  height: 100%;
+  width: 100%;
+  font-size: 12px;
+  font-family: 'Roboto';
+  border-left-width: 1px;
+  padding: 4px;
+  border-left-style: solid;
+  border-style: none;
+  outline: none;
+}
+
+.add-btn {
+  background-color: #0b69ff;
+  color: #ffffff;
+  align-self: flex-end;
+  font-size: 10px;
+  font-family: 'Roboto';
+  width: 60px;
+  padding: 5px;
+  border-radius: 3px;
+  border-style: none;
+}
+
+.password-manager-lg-img {
+  height: 100%;
+  width: 25%;
+}
+
+sub-div1-image2 {
+  display: none;
+}
+
+.sub-div2 {
+  background-color: #5763a5;
+  width: 100%;
+  min-height: 50vh;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.first-div {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.your-password {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.heading-name {
+  color: #f8fafc;
+  font-size: 16px;
+  font-family: 'Roboto';
+  margin-right: 5px;
+}
+
+.colored-text {
+  width: 20px;
+  border-color: #9ba9eb;
+  color: #f8fafc;
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-family: 'Roboto';
+  text-align: center;
+}
+
+.search-holder {
+  background-color: #f8fafc;
+  height: 22px;
+  width: 180px;
+  border-radius: 2px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+hr {
+  background-color: #9ba9eb;
+  height: 1px;
+  width: 100%;
+  border-style: none;
+}
+
+.show-passwords {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  align-self: flex-end;
+}
+
+.check-box {
+  height: 15px;
+  width: 15px;
+  margin-right: 10px;
+  border-style: none;
+  outline: none;
+}
+
+.label-password {
+  color: #f8fafc;
+  font-size: 12px;
+  font-family: 'Roboto';
+}
+
+.empty-state {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.no-passwords-img {
+  height: 170px;
+  width: 220px;
+}
+
+.no-passwords {
+  color: #f8fafc;
+  font-size: 14px;
+  font-family: 'Roboto';
+}
+
+.result-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.item-list {
+  background-color: transparent;
+  border-color: #9ba9eb;
+  height: 80px;
+  width: 200px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  border-style: solid;
+  border-radius: 2px;
+  border-width: 1px;
+  padding: 10px;
+  margin-bottom: 18px;
+  margin-right: 18px;
+}
+
+.initial {
+  background-color: #10b981;
+  color: #ffffff;
+  width: 35px;
+  padding: 8px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-family: 'Roboto';
+  text-align: center;
+  margin-right: 10px;
+}
+
+.list-content {
+  color: #f8fafc;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.website {
+  font-size: 12px;
+  font-family: 'Roboto';
+  margin: 2px;
+}
+
+.password-manager-stars-img {
+  height: 10px;
+  width: 80px;
+  margin-left: 2px;
+  margin-top: 8px;
+}
+
+.del-btn {
+  background-color: transparent;
+  height: 20px;
+  width: 20px;
+  margin-left: auto;
+  border-style: none;
+  outline: none;
+}
+
+.password-manager-delete-img {
+  height: 20px;
+  width: 20px;
+}
+
+.yellow {
+  background-color: #f59e0b;
+}
+
+.green {
+  background-color: #10b981;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.brown {
+  background-color: #b91c1c;
+}
+
+.blue {
+  background-color: #0b69ff;
+}
+
+@media screen and (max-width: 768px) {
+  .sub-div1 {
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .sub-div1-image1 {
+    display: none;
+  }
+  .sub-div1-image2 {
+    height: 200px;
+    width: 300px;
+    margin-bottom: 18px;
+    display: block;
+  }
+  .sub-div2 {
+    min-height: 50vh;
+  }
+  .result-container {
+    justify-content: center;
+  }
+}
